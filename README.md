@@ -106,6 +106,24 @@
 <p><a href="https://jutarbazarbd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/JUTAR-BAZAR"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/JOVIAL-THERAPY/"><img src="assets/sites/jovial-therapy.jpg" alt="Jovial Therapy herbal hair care website on PC and phone" width="52%" align="left"></a>
+<h3>🌿 Jovial Therapy by Essha</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>abid2929.github.io/JOVIAL-THERAPY · own domain coming soon</sub></p>
+<p>Herbal hair-care brand site in pink and green: home, a Shop page and a separate landing page for every product (made for Facebook ads), cash on delivery orders and WhatsApp ordering. Bangladesh SEO (Bangla lines, product schema, sitemap), Facebook Pixel + Conversions API, GA4 and Search Console, and an admin panel with orders, sales chart, order source, visitors, products and backup.</p>
+<p><kbd>PHP 7.4+</kbd> <kbd>JSON</kbd> <kbd>JavaScript</kbd> <kbd>FB Pixel + CAPI</kbd> <kbd>GA4</kbd> <kbd>Admin panel</kbd></p>
+<p><a href="https://abid2929.github.io/JOVIAL-THERAPY/shop/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/JOVIAL-THERAPY/admin/index.html"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/JOVIAL-THERAPY"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<br clear="all">
+<p><b>🎯 4 product landing pages for Facebook ads, tap one to open it:</b></p>
+<p align="center">
+  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/therapy-hair-oil/"><img src="assets/sites/jt-page-1.jpg" alt="Therapy Hair Oil" width="24%"></a>
+  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/herbal-hair-pack/"><img src="assets/sites/jt-page-2.jpg" alt="Herbal Hair Pack" width="24%"></a>
+  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/jovial-coconut-oil/"><img src="assets/sites/jt-page-3.jpg" alt="Jovial Coconut Oil" width="24%"></a>
+  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/hair-care-combo/"><img src="assets/sites/jt-page-4.jpg" alt="Hair Care Combo" width="24%"></a>
+</p>
+</td>
+</tr>
 </table>
 
 <a id="live-demos"></a>
@@ -147,24 +165,6 @@
 <p>Red and white shop for 100+ digital subscriptions (ChatGPT, Gemini, Claude, Netflix, Spotify, Canva, VPN): instant search, 10 category shortcuts, a page for every product, bKash / Nagad / Rocket and a 5-tab phone bar.</p>
 <p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
 <p><a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/ELITE-SMART-HUB/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/ELITE-SMART-HUB"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/JOVIAL-THERAPY/"><img src="assets/sites/jovial-therapy.jpg" alt="Jovial Therapy herbal hair care website on PC and phone" width="52%" align="left"></a>
-<h3>🌿 Jovial Therapy by Essha</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/JOVIAL-THERAPY</sub></p>
-<p>Herbal hair-care brand site in pink and green: home page plus a separate landing page for every product (made for Facebook ads), cash on delivery order form, WhatsApp ordering, Facebook Pixel and a full admin panel for orders, products and backup.</p>
-<p><kbd>PHP 7.4+</kbd> <kbd>JSON</kbd> <kbd>JavaScript</kbd> <kbd>FB Pixel</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://abid2929.github.io/JOVIAL-THERAPY/shop/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/JOVIAL-THERAPY/admin/index.html"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/JOVIAL-THERAPY"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-<br clear="all">
-<p><b>🎯 4 product landing pages for Facebook ads, tap one to open it:</b></p>
-<p align="center">
-  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/therapy-hair-oil/"><img src="assets/sites/jt-page-1.jpg" alt="Therapy Hair Oil" width="24%"></a>
-  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/herbal-hair-pack/"><img src="assets/sites/jt-page-2.jpg" alt="Herbal Hair Pack" width="24%"></a>
-  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/jovial-coconut-oil/"><img src="assets/sites/jt-page-3.jpg" alt="Jovial Coconut Oil" width="24%"></a>
-  <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/hair-care-combo/"><img src="assets/sites/jt-page-4.jpg" alt="Hair Care Combo" width="24%"></a>
-</p>
 </td>
 </tr>
 </table>
