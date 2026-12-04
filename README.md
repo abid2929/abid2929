@@ -186,6 +186,11 @@
 </tr>
 </table>
 
+<p><b>🛠️ In progress right now</b></p>
+
+- 👕 **WesternBD Shop**: a brand-new online clothing store for WesternBD (hoodies, sweatshirts, jeans, panjabi, jerseys) with a hover mega menu, big photo collections and a Bangla admin. Coming soon.
+- 🍽️ **Breeze Restaurant & Cafe**: a new English website for a restaurant in Aftabnagar, Dhaka, with menu, offers, online orders and a Bangla admin. Coming soon.
+
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
