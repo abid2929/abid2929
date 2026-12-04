@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Abid Islam · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%">
+  <img src="assets/banner.png" alt="Abid Islam · Full Stack Web Developer · Websites &amp; online shops that sell" width="100%">
 </p>
 
 <p align="center">
-  <i>Exploring the possibilities of intelligence, technology and imagination to build what comes next.</i>
+  <b>Full Stack Web Developer in Dhaka.</b> I build fast, phone-first websites and online shops in Bangla + English,<br>each with an easy admin panel the owner can run from a phone. <b>Open for new projects.</b>
 </p>
 
 <p align="center">
@@ -11,10 +11,6 @@
   <a href="#live-demos"><b>🚀 GitHub Pages demos</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abid-islam-a926ab2b5/"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://wa.me/8801775776473"><b>💬 WhatsApp</b></a>
-</p>
-
-<p align="center">
-  <img src="assets/ui/stats.svg" alt="12 websites built · 7 live on real domains · 7 online shops with admin · Bangla + English" width="100%">
 </p>
 
 ---
@@ -167,6 +163,16 @@
 <p><a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/ELITE-SMART-HUB/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/ELITE-SMART-HUB"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg" alt="WesternBD clothing shop on PC and phone" width="52%" align="left"></a>
+<h3>👕 WesternBD Shop</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/WESTERNBD-SHOP · new</sub></p>
+<p>A modern menswear store for hoodies, sweatshirts, tees, jeans, panjabi and jerseys: big editorial photo slides, a hover mega menu on PC, a slide-in menu on phone, wishlist and cart, cash on delivery, and a Bangla admin panel for products and orders.</p>
+<p><kbd>PHP</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd></p>
+<p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
 </table>
 
 <a id="more-projects"></a>
@@ -186,12 +192,11 @@
 </tr>
 </table>
 
-<p><b>🛠️ In progress right now</b></p>
-
-- 👕 **WesternBD Shop**: a brand-new online clothing store for WesternBD (hoodies, sweatshirts, jeans, panjabi, jerseys) with a hover mega menu, big photo collections and a Bangla admin. Coming soon.
-- 🍽️ **Breeze Restaurant & Cafe**: a new English website for a restaurant in Aftabnagar, Dhaka, with menu, offers, online orders and a Bangla admin. Coming soon.
-
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
+
+<p align="center">
+  <img src="assets/ui/stats.svg" alt="13 websites built · 7 live on real domains · 8 online shops with admin · Bangla + English" width="100%">
+</p>
 
 <p align="center">
   <a href="https://wa.me/8801775776473"><img src="assets/ui/cta.svg" alt="Need a website or online shop? Message me on WhatsApp" width="100%"></a>
