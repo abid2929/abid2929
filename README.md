@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Abid Islam, Founder of Abidora" width="100%">
+  <img src="assets/banner.png" alt="Abid Islam · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%">
 </p>
 
 <p align="center">
