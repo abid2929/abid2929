@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Abid Islam · Full Stack Web Developer · Websites &amp; online shops that sell" width="100%">
+  <a href="#live-websites"><img src="assets/banner.png" alt="Hi, I am Abid · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%"></a>
 </p>
 
 <p align="center">
