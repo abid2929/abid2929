@@ -146,6 +146,16 @@
 <p><a href="https://bashundharakaziofficebd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://shuvobhai.com/"><img src="assets/sites/christmas-gallery.jpg" alt="Christmas Gallery decoration shop" width="52%" align="left"></a>
+<h3>🎄 Shuvo Bhai · Christmas Gallery</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>shuvobhai.com</sub></p>
+<p>Red and gold Christmas decoration shop in Bangla with an English switch: trees, balls, lights, Santa showpieces, wreaths and gifts, with WhatsApp ordering.</p>
+<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
+<p><a href="https://shuvobhai.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/Christmas-Gallery/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/Christmas-Gallery"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
 </table>
 
 <a id="live-demos"></a>
@@ -172,16 +182,8 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://abid2929.github.io/Christmas-Gallery/"><img src="assets/sites/christmas-gallery.jpg" alt="Christmas Gallery decoration shop" width="100%"></a>
-<h3>🎄 Christmas Gallery</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/Christmas-Gallery</sub></p>
-<p>Red and gold Christmas decoration shop in Bangla with an English switch: trees, balls, lights, Santa showpieces, wreaths and gifts, with WhatsApp ordering.</p>
-<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
-<p><a href="https://abid2929.github.io/Christmas-Gallery/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/Christmas-Gallery/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/Christmas-Gallery"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/sites/elite-smart-hub.jpg" alt="Elite Smart Hub premium subscription shop" width="100%"></a>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/sites/elite-smart-hub.jpg" alt="Elite Smart Hub premium subscription shop" width="52%" align="left"></a>
 <h3>👑 Elite Smart Hub</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/ELITE-SMART-HUB</sub></p>
 <p>Red and white shop for 100+ digital subscriptions (ChatGPT, Gemini, Claude, Netflix, Spotify, Canva, VPN): instant search, 10 category shortcuts, a page for every product, bKash / Nagad / Rocket and a 5-tab phone bar.</p>
@@ -211,7 +213,7 @@
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <img src="assets/ui/stats.svg" alt="15 websites built · 8 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg" alt="15 websites built · 9 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
 </p>
 
 <p align="center">
