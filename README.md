@@ -156,6 +156,16 @@
 <p><a href="https://shuvobhai.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/Christmas-Gallery/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/Christmas-Gallery"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://social.boostnixmedia.com/"><img src="assets/sites/social.jpg" alt="Boostnix Social publishing platform" width="52%" align="left"></a>
+<h3>📣 Boostnix Social</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>social.boostnixmedia.com</sub></p>
+<p>Social media publishing platform: write once and post or schedule to Facebook, Instagram, YouTube, TikTok, X, Threads, LinkedIn, Pinterest, Telegram and WhatsApp, with a calendar, bulk scheduler, analytics and an AI assistant.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>Cron</kbd> <kbd>Official APIs</kbd> <kbd>Gemini AI</kbd></p>
+<p><a href="https://social.boostnixmedia.com/"><img src="assets/ui/b-app.svg" alt="Open" height="34"></a></p>
+</td>
+</tr>
 </table>
 
 <a id="live-demos"></a>
@@ -193,27 +203,11 @@
 </tr>
 </table>
 
-<a id="more-projects"></a>
-
-<p align="center"><img src="assets/ui/h-more.svg" alt="More projects" width="100%"></p>
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://social.boostnixmedia.com/"><img src="assets/sites/social.jpg" alt="Boostnix Social publishing platform" width="52%" align="left"></a>
-<h3>📣 Boostnix Social</h3>
-<p>🔗 <sub>social.boostnixmedia.com</sub></p>
-<p>Social media publishing platform: write once and post or schedule to Facebook, Instagram, YouTube, TikTok, X, Threads, LinkedIn, Pinterest, Telegram and WhatsApp, with a calendar, bulk scheduler, analytics and an AI assistant.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>Cron</kbd> <kbd>Official APIs</kbd> <kbd>Gemini AI</kbd></p>
-<p><a href="https://social.boostnixmedia.com/"><img src="assets/ui/b-app.svg" alt="Open" height="34"></a></p>
-</td>
-</tr>
-</table>
 
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <img src="assets/ui/stats.svg" alt="15 websites built · 9 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg" alt="15 websites built · 10 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
 </p>
 
 <p align="center">
