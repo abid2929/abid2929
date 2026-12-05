@@ -35,7 +35,7 @@
 
 <a id="live-websites"></a>
 
-<p align="center"><img src="assets/ui/h-live.svg" alt="Live websites" width="100%"></p>
+<p align="center"><img src="assets/ui/h-live.svg" alt="My websites" width="100%"></p>
 
 <table>
 <tr>
@@ -48,22 +48,22 @@
 <p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://boostnixmedia.com/"><img src="assets/sites/boostnix.jpg" alt="Boostnix Media agency website" width="100%"></a>
-<h3>📈 Boostnix Media</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>boostnixmedia.com</sub></p>
-<p>Digital marketing agency website: services, monthly plans, digital products store, video showcase, online orders and contact, with its own admin and tracking.</p>
-<p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>GA4 + Pixel</kbd></p>
-<p><a href="https://boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BOOSTNIX-MEDIA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg" alt="Loom and Lustre fashion and beauty store" width="100%"></a>
 <h3>💄 Loom &amp; Lustre</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>loomlustreshop.com</sub></p>
 <p>Premium fashion and beauty store: sarees, kurtis, western wear, men, kids, home decor, bags, jewellery and makeup, with department menus, flash sale countdown, wishlist and admin backup.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd></p>
 <p><a href="https://loomlustreshop.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/Loom-Lustre"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg" alt="WesternBD clothing shop on PC and phone" width="100%"></a>
+<h3>👕 WesternBD Shop</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/WESTERNBD-SHOP · new</sub></p>
+<p>A modern menswear store for hoodies, sweatshirts, tees, jeans, panjabi and jerseys: big editorial photo slides, a hover mega menu on PC, a slide-in menu on phone, wishlist and cart, cash on delivery, and a Bangla admin panel for products and orders.</p>
+<p><kbd>PHP</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd></p>
+<p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://lifebdshop.com/"><img src="assets/sites/lifebdshop.jpg" alt="Life BD Shop online shoe shop" width="100%"></a>
@@ -76,30 +76,38 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://petversebd.com/"><img src="assets/sites/petverse.jpg" alt="PetVerse pet shop" width="100%"></a>
-<h3>🐾 PetVerse</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>petversebd.com</sub></p>
-<p>Pet shop and care for Bashundhara and Baridhara: food by brand, toys, pharmacy, deals of the day and home service booking, with its own English + Bangla admin and one-click backup.</p>
-<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
-<p><a href="https://petversebd.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/petverse"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<a href="https://boostnixmedia.com/"><img src="assets/sites/boostnix.jpg" alt="Boostnix Media agency website" width="100%"></a>
+<h3>📈 Boostnix Media</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>boostnixmedia.com</sub></p>
+<p>Digital marketing agency website: services, monthly plans, digital products store, video showcase, online orders and contact, with its own admin and tracking.</p>
+<p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>GA4 + Pixel</kbd></p>
+<p><a href="https://boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BOOSTNIX-MEDIA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://bashundharakaziofficebd.com/"><img src="assets/sites/kazi.jpg" alt="Bashundhara Kazi Office website" width="100%"></a>
-<h3>🕌 Bashundhara Kazi Office</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>bashundharakaziofficebd.com</sub></p>
-<p>Bilingual (Bangla + English) service website for a Kazi office in Dhaka: services, photo gallery, videos, contact and a private admin panel.</p>
-<p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd></p>
-<p><a href="https://bashundharakaziofficebd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg" alt="Jutar Bazar online shoe shop" width="52%" align="left"></a>
+<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg" alt="Jutar Bazar online shoe shop" width="100%"></a>
 <h3>👟 Jutar Bazar</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>jutarbazarbd.com</sub></p>
 <p>Bangla-first online shoe shop: light premium banners, style cards, cart, cash on delivery, order tracking and WhatsApp ordering. Bangla admin with sales chart and AI auto captions.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
 <p><a href="https://jutarbazarbd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/JUTAR-BAZAR"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://breezeaftabnagar.com/"><img src="assets/sites/breeze.jpg" alt="Breeze Restaurant and Cafe website" width="100%"></a>
+<h3>🍽️ Breeze Restaurant &amp; Cafe</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>breezeaftabnagar.com</sub></p>
+<p>Premium restaurant website for Aftabnagar, Dhaka: two family feasts made to share, a simple online order with area-based delivery, customer reviews and a Bangla + English admin panel.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>FB Pixel + CAPI</kbd></p>
+<p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://mithuvhai.com/"><img src="assets/sites/jutar-aroth.jpg" alt="Mithu Bhai premium footwear store" width="100%"></a>
+<h3>👞 Mithu Bhai</h3>
+<p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com · new site launching soon</sub></p>
+<p>Premium footwear store in Dhaka: Chelsea boots, sneakers, boots, loafers, formal and half shoes and a women's collection, with a cinematic video hero, trending tabs, WhatsApp ordering and a Bangla admin panel.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
+<p><a href="https://mithuvhai.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
 </tr>
 <tr>
@@ -118,6 +126,24 @@
   <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/jovial-coconut-oil/"><img src="assets/sites/jt-page-3.jpg" alt="Jovial Coconut Oil" width="24%"></a>
   <a href="https://abid2929.github.io/JOVIAL-THERAPY/product/hair-care-combo/"><img src="assets/sites/jt-page-4.jpg" alt="Hair Care Combo" width="24%"></a>
 </p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://petversebd.com/"><img src="assets/sites/petverse.jpg" alt="PetVerse pet shop" width="100%"></a>
+<h3>🐾 PetVerse</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>petversebd.com</sub></p>
+<p>Pet shop and care for Bashundhara and Baridhara: food by brand, toys, pharmacy, deals of the day and home service booking, with its own English + Bangla admin and one-click backup.</p>
+<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
+<p><a href="https://petversebd.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/petverse"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://bashundharakaziofficebd.com/"><img src="assets/sites/kazi.jpg" alt="Bashundhara Kazi Office website" width="100%"></a>
+<h3>🕌 Bashundhara Kazi Office</h3>
+<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>bashundharakaziofficebd.com</sub></p>
+<p>Bilingual (Bangla + English) service website for a Kazi office in Dhaka: services, photo gallery, videos, contact and a private admin panel.</p>
+<p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd></p>
+<p><a href="https://bashundharakaziofficebd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
 </table>
@@ -163,16 +189,6 @@
 <p><a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/ELITE-SMART-HUB/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/ELITE-SMART-HUB"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg" alt="WesternBD clothing shop on PC and phone" width="52%" align="left"></a>
-<h3>👕 WesternBD Shop</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/WESTERNBD-SHOP · new</sub></p>
-<p>A modern menswear store for hoodies, sweatshirts, tees, jeans, panjabi and jerseys: big editorial photo slides, a hover mega menu on PC, a slide-in menu on phone, wishlist and cart, cash on delivery, and a Bangla admin panel for products and orders.</p>
-<p><kbd>PHP</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd></p>
-<p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
 </table>
 
 <a id="more-projects"></a>
@@ -195,7 +211,7 @@
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <img src="assets/ui/stats.svg" alt="13 websites built · 7 live on real domains · 8 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg" alt="15 websites built · 8 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
 </p>
 
 <p align="center">
