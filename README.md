@@ -102,8 +102,8 @@
 <p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg" alt="Mithu Bhai premium footwear store" width="100%"></a>
-<h3>👞 Mithu Bhai</h3>
+<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg" alt="MITHU VHAI premium footwear store" width="100%"></a>
+<h3>👞 MITHU VHAI</h3>
 <p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com</sub></p>
 <p>Premium footwear store in Dhaka: Chelsea boots, sneakers, boots, loafers, formal and half shoes and a women's collection, with a cinematic video hero, trending tabs, WhatsApp ordering and a Bangla admin panel.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
