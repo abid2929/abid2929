@@ -203,7 +203,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/sites/rana-shop.jpg" alt="Rana Shop clothing store on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/sites/rana-shop.jpg?v=81" alt="Rana Shop clothing store on PC and phone" width="52%" align="left"></a>
 <h3>👔 Rana Shop</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/RANA-SHOP</sub></p>
 <p>Menswear store for shirts, pants, t-shirts and jackets in Bangla: a bold logo hero, tap-a-photo-to-order tiles, zoomable product photos, cart and cash on delivery, customer accounts with email codes, and an admin panel with orders, courier copy and print.</p>
