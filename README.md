@@ -102,12 +102,12 @@
 <p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg" alt="Mithu Bhai premium footwear store" width="100%"></a>
+<a href="https://github.com/abid2929/abid2929/blob/main/assets/sites/mithu-bhai.jpg"><img src="assets/sites/mithu-bhai.jpg" alt="Mithu Bhai premium footwear store" width="100%"></a>
 <h3>👞 Mithu Bhai</h3>
-<p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com · new site launching soon</sub></p>
+<p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com · launching soon, tap to see the preview</sub></p>
 <p>Premium footwear store in Dhaka: Chelsea boots, sneakers, boots, loafers, formal and half shoes and a women's collection, with a cinematic video hero, trending tabs, WhatsApp ordering and a Bangla admin panel.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://mithuvhai.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
+<p><a href="https://github.com/abid2929/abid2929/blob/main/assets/sites/mithu-bhai.jpg"><img src="assets/ui/b-preview.svg" alt="Preview" height="34"></a></p>
 </td>
 </tr>
 <tr>
