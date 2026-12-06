@@ -36,7 +36,6 @@
 ## 👋 About me
 
 - 🚀 **Founder of [Abidora](https://abidora.boostnixmedia.com/)**, an immersive web universe of 3D worlds with its own AI assistant.
-- 💼 **Working at [Boostnix Media](https://boostnixmedia.com/)**, a digital marketing and web agency that builds websites and online shops for businesses in Bangladesh.
 - 🎓 BBA student, 73rd batch, **Shanto-Mariam University of Creative Technology** (SMUCT).
 - 📍 Based in **Dhaka, Bangladesh**. I build in **Bangla and English**, so websites work for customers in cities and villages alike.
 - ⚡ Every site I ship is **phone-first, fast and SEO-ready**, and every shop comes with an **easy Bangla admin panel** for the owner.
@@ -256,7 +255,6 @@ Need a website, an online shop or digital marketing for your business? Message m
   <a href="https://x.com/AbidIslam129309"><img src="assets/ui/btn-x.svg" alt="X (Twitter)" height="40"></a>&nbsp;
   <a href="https://www.tiktok.com/@abid_shaa"><img src="assets/ui/btn-tiktok.svg" alt="TikTok" height="40"></a>&nbsp;
   <a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/btn-abidora.svg" alt="Abidora" height="40"></a>&nbsp;
-  <a href="https://boostnixmedia.com/"><img src="assets/ui/btn-boostnix.svg" alt="Boostnix Media" height="40"></a>&nbsp;
 </p>
 
 <p align="center"><sub>Thanks for visiting ✨ · Made with care in Dhaka, Bangladesh</sub></p>
