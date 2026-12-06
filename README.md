@@ -227,7 +227,7 @@
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <img src="assets/ui/stats.svg" alt="15 websites built · 10 live on real domains · 9 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg?v=1610" alt="16 websites built · 10 live on real domains · 10 online shops with admin · Bangla + English" width="100%">
 </p>
 
 <p align="center">
