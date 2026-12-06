@@ -15,6 +15,16 @@
 
 ---
 
+## 🆕 Latest work · December 2026
+
+- 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.11: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
+- 👞 **[MITHU VHAI](https://abid2929.github.io/Mithu-Bhai/)** v4.9: full premium redesign, hero slideshow, coupons, Steadfast courier from the admin and an admin Android app.
+- 👔 **[Rana Shop](https://abid2929.github.io/RANA-SHOP/)** v8: new full-width English storefront with search, category columns and a Sale page.
+- 👕 **[WesternBD Shop](https://abid2929.github.io/WESTERNBD-SHOP/)**: brand-new editorial clothing store with a hover mega menu.
+- 🍽️ **[Breeze Restaurant](https://breezeaftabnagar.com/)**: new premium restaurant site with online ordering, now live.
+
+---
+
 ## 🧰 Tools I work with
 
 <p align="center">
@@ -48,11 +58,11 @@
 <p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg" alt="Loom and Lustre fashion and beauty store" width="100%"></a>
+<a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg?v=2011" alt="Loom and Lustre fashion, beauty and food store" width="100%"></a>
 <h3>💄 Loom &amp; Lustre</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>loomlustreshop.com</sub></p>
-<p>Premium fashion and beauty store: sarees, kurtis, western wear, men, kids, home decor, bags, jewellery and makeup, with department menus, flash sale countdown, wishlist and admin backup.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd></p>
+<p>Premium fashion, beauty and food store: sarees, kurtis, western wear, men, kids, bags, jewellery, makeup and a new Food department, with mega menus, country and brand filters, a Luxe store, flash sale countdown and an admin photo cropper. Android app build ready for Play Store.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Android app</kbd></p>
 <p><a href="https://loomlustreshop.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/Loom-Lustre"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
@@ -102,11 +112,11 @@
 <p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg?v=44" alt="MITHU VHAI premium footwear store" width="100%"></a>
+<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg?v=492" alt="MITHU VHAI premium footwear store" width="100%"></a>
 <h3>👞 MITHU VHAI</h3>
 <p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com</sub></p>
-<p>Premium footwear store in Dhaka: Chelsea boots, sneakers, boots, loafers, formal and half shoes and a women's collection, with a cinematic video hero, trending tabs, WhatsApp ordering and a Bangla admin panel.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
+<p>Premium footwear store in Dhaka: sneakers, Chelsea boots, loafers, formal shoes and a women's collection, with a photo hero slideshow, coupons, order tracking, Steadfast courier booking from the admin and an admin Android app.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Steadfast API</kbd> <kbd>Android app</kbd></p>
 <p><a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/ui/b-shop.svg" alt="Open demo" height="34"></a> <a href="https://github.com/abid2929/Mithu-Bhai"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
@@ -206,7 +216,7 @@
 <a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/sites/rana-shop.jpg?v=81" alt="Rana Shop clothing store on PC and phone" width="52%" align="left"></a>
 <h3>👔 Rana Shop</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/RANA-SHOP</sub></p>
-<p>Menswear store for shirts, pants, t-shirts and jackets in Bangla: a bold logo hero, tap-a-photo-to-order tiles, zoomable product photos, cart and cash on delivery, customer accounts with email codes, and an admin panel with orders, courier copy and print.</p>
+<p>Full-width menswear store for shirts, pants, t-shirts and shoes: a 4-photo hero with big RANA SHOP type, search, category columns, Sale page, cart and cash on delivery, and an admin panel with orders, courier copy and print.</p>
 <p><kbd>PHP 8</kbd> <kbd>MySQL</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
 <p><a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/RANA-SHOP/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/RANA-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
