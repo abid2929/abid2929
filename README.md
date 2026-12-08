@@ -37,8 +37,6 @@
 
 ## 👋 About me
 
-<a href="https://abidora.boostnixmedia.com/founder/"><img src="assets/founder.jpg" alt="Abid Islam, Founder of Abidora" width="100%"></a>
-
 - 🚀 **Founder of [Abidora](https://abidora.boostnixmedia.com/)**, an immersive web universe of 3D worlds with its own AI assistant.
 - 🎓 BBA student, 73rd batch, **Shanto-Mariam University of Creative Technology** (SMUCT).
 - 📍 Based in **Dhaka, Bangladesh**. I build in **Bangla and English**, so websites work for customers in cities and villages alike.
@@ -52,14 +50,22 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/abidora.jpg" alt="Abidora immersive 3D universe" width="100%"></a>
+<td colspan="2" valign="top">
+<a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/abidora.jpg" alt="Abidora immersive 3D universe" width="52%" align="left"></a>
 <h3>🌌 Abidora</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>abidora.boostnixmedia.com</sub></p>
 <p>"A Universe Without Limits": my own platform of immersive 3D worlds you can explore and play with, an AI assistant with voice, and 10 languages.</p>
 <p><kbd>Astro</kbd> <kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>PHP</kbd> <kbd>Gemini AI</kbd></p>
 <p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<br clear="all">
+<p align="center">
+  <a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/ab-3d-watch.jpg" alt="Abidora 3D watch studio" width="32%"></a>
+  <a href="https://abidora.boostnixmedia.com/founder/"><img src="assets/sites/ab-founder.jpg" alt="Abid Islam, Founder of Abidora" width="32%"></a>
+  <a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/ab-worlds.jpg" alt="Thirty worlds, one universe" width="32%"></a>
+</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg?v=2011" alt="Loom and Lustre fashion, beauty and food store" width="100%"></a>
 <h3>💄 Loom &amp; Lustre</h3>
@@ -68,8 +74,6 @@
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Android app</kbd></p>
 <p><a href="https://loomlustreshop.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/Loom-Lustre"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg" alt="WesternBD clothing shop on PC and phone" width="100%"></a>
 <h3>👕 WesternBD Shop</h3>
@@ -78,6 +82,8 @@
 <p><kbd>PHP</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd></p>
 <p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://lifebdshop.com/"><img src="assets/sites/lifebdshop.jpg" alt="Life BD Shop online shoe shop" width="100%"></a>
 <h3>🧡 Life BD Shop</h3>
@@ -86,8 +92,6 @@
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
 <p><a href="https://lifebdshop.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://boostnixmedia.com/"><img src="assets/sites/boostnix.jpg" alt="Boostnix Media agency website" width="100%"></a>
 <h3>📈 Boostnix Media</h3>
@@ -96,6 +100,8 @@
 <p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>GA4 + Pixel</kbd></p>
 <p><a href="https://boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/BOOSTNIX-MEDIA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg" alt="Jutar Bazar online shoe shop" width="100%"></a>
 <h3>👟 Jutar Bazar</h3>
@@ -104,8 +110,6 @@
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
 <p><a href="https://jutarbazarbd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/JUTAR-BAZAR"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://breezeaftabnagar.com/"><img src="assets/sites/breeze.jpg" alt="Breeze Restaurant and Cafe website" width="100%"></a>
 <h3>🍽️ Breeze Restaurant &amp; Cafe</h3>
@@ -114,8 +118,10 @@
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>FB Pixel + CAPI</kbd></p>
 <p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg?v=492" alt="MITHU VHAI premium footwear store" width="100%"></a>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/Mithu-Bhai/"><img src="assets/sites/mithu-bhai.jpg?v=492" alt="MITHU VHAI premium footwear store" width="52%" align="left"></a>
 <h3>👞 MITHU VHAI</h3>
 <p><img src="assets/ui/s-soon.svg" alt="coming soon" height="22">&nbsp; <sub>mithuvhai.com</sub></p>
 <p>Premium footwear store in Dhaka: sneakers, Chelsea boots, loafers, formal shoes and a women's collection, with a photo hero slideshow, coupons, order tracking, Steadfast courier booking from the admin and an admin Android app.</p>
