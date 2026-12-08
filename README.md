@@ -57,11 +57,6 @@
 <p>"A Universe Without Limits": my own platform of immersive 3D worlds you can explore and play with, an AI assistant with voice, and 10 languages.</p>
 <p><kbd>Astro</kbd> <kbd>TypeScript</kbd> <kbd>Three.js</kbd> <kbd>PHP</kbd> <kbd>Gemini AI</kbd></p>
 <p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-<p>
-  <a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/ab-3d-watch.jpg" alt="Abidora 3D watch studio" width="31%"></a>
-  <a href="https://abidora.boostnixmedia.com/founder/"><img src="assets/sites/ab-founder.jpg" alt="Abid Islam, Founder of Abidora" width="31%"></a>
-  <a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/ab-worlds.jpg" alt="Thirty worlds, one universe" width="31%"></a>
-</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg?v=2011" alt="Loom and Lustre fashion, beauty and food store" width="100%"></a>
