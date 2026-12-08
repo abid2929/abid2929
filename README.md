@@ -17,6 +17,8 @@
 
 ## 🆕 Latest work · December 2026
 
+- 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
+- 👞 **[DaazBD](https://abid2929.github.io/DAAZBD/)**: new premium men's shoe shop with a Bangla admin panel.
 - 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.11: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
 - 👞 **[MITHU VHAI](https://abid2929.github.io/Mithu-Bhai/)** v4.9: full premium redesign, hero slideshow, coupons, Steadfast courier from the admin and an admin Android app.
 - 👔 **[Rana Shop](https://abid2929.github.io/RANA-SHOP/)** v8: new full-width English storefront with search, category columns and a Sale page.
@@ -220,13 +222,33 @@
 <p><a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/RANA-SHOP/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/RANA-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
+<h3>👞 DaazBD</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/DAAZBD · new</sub></p>
+<p>Premium men's shoe shop for Fortune Shopping Mall, Mouchak: photo hero slider, shop by category, wishlist and cart, order tracking, cash on delivery all over Bangladesh, a phone app-style bottom bar and a Bangla admin panel.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
+<p><a href="https://abid2929.github.io/DAAZBD/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/DAAZBD"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/sites/ai-reply.jpg" alt="AI auto-reply chat for Facebook Messenger and WhatsApp" width="52%" align="left"></a>
+<h3>🤖 AI Auto-Reply for Messenger &amp; WhatsApp</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/BOOSTNIX-AI-REPLY · new</sub></p>
+<p>An AI sales assistant for Facebook pages and WhatsApp that talks like a real person in Bangla or English: it reads product screenshots, sends the photo card and link, offers packages, collects name, phone and address, confirms the order with an order number and drops it into the shop's admin with a Gmail alert. One Bangla panel runs about 20 pages.</p>
+<p><kbd>PHP 8</kbd> <kbd>Gemini AI</kbd> <kbd>Messenger API</kbd> <kbd>WhatsApp Cloud API</kbd></p>
+<p><a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/ui/b-demo.svg" alt="Watch demo" height="34"></a> <a href="https://github.com/abid2929/BOOSTNIX-AI-REPLY"><img src="assets/ui/b-code.svg" alt="Showcase" height="34"></a></p>
+</td>
+</tr>
 </table>
 
 
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <img src="assets/ui/stats.svg?v=1610" alt="16 websites built · 10 live on real domains · 10 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg?v=1811" alt="18 projects built · 10 live on real domains · 11 online shops with admin · Bangla + English" width="100%">
 </p>
 
 <p align="center">
