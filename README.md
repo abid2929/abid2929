@@ -37,6 +37,8 @@
 
 ## 👋 About me
 
+<a href="https://abidora.boostnixmedia.com/founder/"><img src="assets/founder.jpg" alt="Abid Islam, Founder of Abidora" width="100%"></a>
+
 - 🚀 **Founder of [Abidora](https://abidora.boostnixmedia.com/)**, an immersive web universe of 3D worlds with its own AI assistant.
 - 🎓 BBA student, 73rd batch, **Shanto-Mariam University of Creative Technology** (SMUCT).
 - 📍 Based in **Dhaka, Bangladesh**. I build in **Bangla and English**, so websites work for customers in cities and villages alike.
