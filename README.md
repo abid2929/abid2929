@@ -21,10 +21,10 @@
   <img src="assets/ui/stats.svg?v=1812" alt="18 projects built · 12 live on real domains · 12 online shops with admin · Bangla + English" width="100%">
 </p>
 
-## 🎬 My work in 30 seconds
+## 🎬 My work in motion
 
 <p align="center">
-  <a href="#live-websites"><img src="assets/showreel.webp?v=1" alt="Showreel of my websites: Loom and Lustre, Life BD Shop, Jutar Bazar, Breeze, MITHU VHAI, Jovial Therapy, PetVerse, Kazi Office, Shuvo Bhai, DaazBD and more" width="100%"></a>
+  <a href="#live-websites"><img src="assets/showreel.svg?v=2" alt="Showreel of my websites: Loom and Lustre, Life BD Shop, Jutar Bazar, Breeze, MITHU VHAI, Jovial Therapy, PetVerse, Kazi Office, Shuvo Bhai, DaazBD and more" width="100%"></a>
 </p>
 
 ---
