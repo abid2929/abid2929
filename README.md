@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#live-websites"><img src="assets/banner.png?v=1812" alt="Hi, I am Abid · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%"></a>
+  <a href="#live-websites"><img src="assets/banner.png?v=1913" alt="Hi, I am Abid · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%"></a>
 </p>
 
 <p align="center">
@@ -18,13 +18,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/ui/stats.svg?v=1812" alt="18 projects built · 12 live on real domains · 12 online shops with admin · Bangla + English" width="100%">
+  <img src="assets/ui/stats.svg?v=1913" alt="19 projects built · 12 live on real domains · 13 online shops with admin · Bangla + English" width="100%">
 </p>
 
 ## 🎬 My work in motion
 
 <p align="center">
-  <a href="#live-websites"><img src="assets/showreel.svg?v=2" alt="Showreel of my websites: Loom and Lustre, Life BD Shop, Jutar Bazar, Breeze, MITHU VHAI, Jovial Therapy, PetVerse, Kazi Office, Shuvo Bhai, DaazBD and more" width="100%"></a>
+  <a href="#live-websites"><img src="assets/showreel.svg?v=3" alt="Showreel of my websites: Loom and Lustre, Life BD Shop, Jutar Bazar, Breeze, MITHU VHAI, Jovial Therapy, PetVerse, Kazi Office, Shuvo Bhai, DaazBD and more" width="100%"></a>
 </p>
 
 ---
@@ -32,13 +32,13 @@
 ## 🆕 Latest work · December 2026
 
 - 🎄 **[Shuvo Bhai · Christmas Gallery](https://shuvobhai.com/)**: now live on its own domain, with an admin Android app.
-- 👞 **[MITHU VHAI](https://mithuvhai.com/)**: premium footwear store, now live on its own domain.
+- 👞 **[MITHU VHAI](https://mithuvhai.com/)** v5.7: premium footwear store, now live on its own domain.
 - 🌿 **[Jovial Therapy](https://jovialtherapy.com/)**: herbal hair-care brand, now live on its own domain with 2 combo offers.
 - 🐾 **[PetVerse](https://petversebd.com/)**: Friday offer, Steadfast + Pathao courier booking and phone order alerts for the owner.
 - 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
 - 👞 **[DaazBD](https://abid2929.github.io/DAAZBD/)**: new premium men's shoe shop with a Bangla admin panel.
 - 👕 **[Obichol Fashion House](https://abid2929.github.io/OBICHOL-FASHION-HOUSE/)**: new wholesale (পাইকারি) garments site that opens in Bangla, for shops in all 64 districts.
-- 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.11: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
+- 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.14: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
 - 👕 **[WesternBD Shop](https://abid2929.github.io/WESTERNBD-SHOP/)**: brand-new editorial clothing store with a hover mega menu.
 - 🍽️ **[Breeze Restaurant](https://breezeaftabnagar.com/)**: new premium restaurant site with online ordering, now live.
 
@@ -92,13 +92,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg" alt="WesternBD clothing shop on PC and phone" width="100%"></a>
+<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg?v=1209" alt="WesternBD clothing shop on PC and phone" width="100%"></a>
 <h3>👕 WesternBD Shop</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/WESTERNBD-SHOP · new</sub></p>
 <p>A modern menswear store for hoodies, sweatshirts, tees, jeans, panjabi and jerseys: big editorial photo slides, a hover mega menu on PC, a slide-in menu on phone, wishlist and cart, cash on delivery, and a Bangla admin panel for products and orders.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://lifebdshop.com/"><img src="assets/sites/lifebdshop.jpg" alt="Life BD Shop online shoe shop" width="100%"></a>
+<a href="https://lifebdshop.com/"><img src="assets/sites/lifebdshop.jpg?v=1209" alt="Life BD Shop online shoe shop" width="100%"></a>
 <h3>🧡 Life BD Shop</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>lifebdshop.com</sub></p>
 <p>Orange and white sneaker shop, rebuilt from WordPress into a fast custom site: running, sneakers and fashion shoes, one-tap Order Now, cash on delivery and a Bangla admin panel.</p>
@@ -122,7 +122,7 @@
 <p>Digital marketing agency website: services, monthly plans, digital products store, video showcase, online orders and contact, with its own admin and tracking.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg" alt="Jutar Bazar online shoe shop" width="100%"></a>
+<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg?v=1209" alt="Jutar Bazar online shoe shop" width="100%"></a>
 <h3>👟 Jutar Bazar</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>jutarbazarbd.com</sub></p>
 <p>Bangla-first online shoe shop: light premium banners, style cards, cart, cash on delivery, order tracking and WhatsApp ordering. Bangla admin with sales chart and AI auto captions.</p>
@@ -146,7 +146,7 @@
 <p>Premium restaurant website for Aftabnagar, Dhaka: two family feasts made to share, a simple online order with area-based delivery, customer reviews and a Bangla + English admin panel.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg?v=492" alt="MITHU VHAI premium footwear store" width="100%"></a>
+<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg?v=57" alt="MITHU VHAI premium footwear store" width="100%"></a>
 <h3>👞 MITHU VHAI</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>mithuvhai.com</sub></p>
 <p>Premium footwear store in Dhaka: sneakers, Chelsea boots, loafers, formal shoes and a women's collection, with a photo hero slideshow, coupons, order tracking, Steadfast courier booking from the admin and an admin Android app.</p>
@@ -175,7 +175,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://petversebd.com/"><img src="assets/sites/petverse.jpg" alt="PetVerse pet shop" width="100%"></a>
+<a href="https://petversebd.com/"><img src="assets/sites/petverse.jpg?v=1209" alt="PetVerse pet shop" width="100%"></a>
 <h3>🐾 PetVerse</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>petversebd.com</sub></p>
 <p>Pet shop and care for Bashundhara and Baridhara: food by brand, toys, pharmacy, deals of the day and home service booking, with its own English + Bangla admin and one-click backup.</p>
@@ -199,7 +199,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://shuvobhai.com/"><img src="assets/sites/christmas-gallery.jpg" alt="Christmas Gallery decoration shop" width="52%" align="left"></a>
+<a href="https://shuvobhai.com/"><img src="assets/sites/christmas-gallery.jpg?v=1209" alt="Christmas Gallery decoration shop" width="52%" align="left"></a>
 <h3>🎄 Shuvo Bhai · Christmas Gallery</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>shuvobhai.com</sub></p>
 <p>Red and gold Christmas decoration shop in Bangla with an English switch: trees, balls, lights, Santa showpieces, wreaths and gifts, with WhatsApp ordering.</p>
@@ -237,7 +237,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/sites/elite-smart-hub.jpg" alt="Elite Smart Hub premium subscription shop" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/sites/elite-smart-hub.jpg?v=1209" alt="Elite Smart Hub premium subscription shop" width="52%" align="left"></a>
 <h3>👑 Elite Smart Hub</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/ELITE-SMART-HUB</sub></p>
 <p>Red and white shop for 100+ digital subscriptions (ChatGPT, Gemini, Claude, Netflix, Spotify, Canva, VPN): instant search, 10 category shortcuts, a page for every product, bKash / Nagad / Rocket and a 5-tab phone bar.</p>
@@ -257,7 +257,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg?v=1209" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
 <h3>👞 DaazBD</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/DAAZBD · new</sub></p>
 <p>Premium men's shoe shop for Fortune Shopping Mall, Mouchak: photo hero slider, shop by category, wishlist and cart, order tracking, cash on delivery all over Bangladesh, a phone app-style bottom bar and a Bangla admin panel.</p>
