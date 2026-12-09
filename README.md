@@ -37,6 +37,7 @@
 - 🐾 **[PetVerse](https://petversebd.com/)**: Friday offer, Steadfast + Pathao courier booking and phone order alerts for the owner.
 - 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
 - 👞 **[DaazBD](https://abid2929.github.io/DAAZBD/)**: new premium men's shoe shop with a Bangla admin panel.
+- 👕 **[Obichol Fashion House](https://abid2929.github.io/OBICHOL-FASHION-HOUSE/)**: new wholesale (পাইকারি) garments site that opens in Bangla, for shops in all 64 districts.
 - 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.11: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
 - 👕 **[WesternBD Shop](https://abid2929.github.io/WESTERNBD-SHOP/)**: brand-new editorial clothing store with a hover mega menu.
 - 🍽️ **[Breeze Restaurant](https://breezeaftabnagar.com/)**: new premium restaurant site with online ordering, now live.
@@ -262,6 +263,16 @@
 <p>Premium men's shoe shop for Fortune Shopping Mall, Mouchak: photo hero slider, shop by category, wishlist and cart, order tracking, cash on delivery all over Bangladesh, a phone app-style bottom bar and a Bangla admin panel.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
 <p><a href="https://abid2929.github.io/DAAZBD/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/DAAZBD"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
+<h3>👕 Obichol Fashion House</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/OBICHOL-FASHION-HOUSE · new</sub></p>
+<p>Wholesale readymade garments site for shop owners all over Bangladesh: opens in full Bangla with an English switch, boys, girls, men's, ladies and baby wear in lots, mix sizes in one lot, a scroll "how it works" with a live phone mockup, delivery charge card, district finder for all 64 districts and a Bangla admin panel with an Android app.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
+<p><a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/OBICHOL-FASHION-HOUSE"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
 <tr>
