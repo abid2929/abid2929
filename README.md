@@ -267,7 +267,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg?v=2" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
 <h3>👕 Obichol Fashion House</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/OBICHOL-FASHION-HOUSE · new</sub></p>
 <p>Wholesale readymade garments site for shop owners all over Bangladesh: opens in full Bangla with an English switch, boys, girls, men's, ladies and baby wear in lots, mix sizes in one lot, a scroll "how it works" with a live phone mockup, delivery charge card, district finder for all 64 districts and a Bangla admin panel with an Android app.</p>
