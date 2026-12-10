@@ -67,144 +67,63 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://abidora.boostnixmedia.com/"><img src="assets/sites/abidora.jpg" alt="Abidora immersive 3D universe" width="100%"></a>
-<h3>🌌 Abidora</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>abidora.<wbr>boostnixmedia.<wbr>com</sub></p>
-<p>My own universe of immersive 3D worlds, with an AI assistant that talks and 10 languages.</p>
+<td width="50%" align="center">
+<a href="https://abidora.boostnixmedia.com/"><img src="assets/cards/abidora.jpg?v=1" alt="Abidora" width="100%"></a>
+<sub><b><a href="https://abidora.boostnixmedia.com/">🌐 Visit</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/ABID-ORA">💻 Code</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://loomlustreshop.com/"><img src="assets/sites/loom-lustre.jpg?v=2011" alt="Loom and Lustre fashion, beauty and food store" width="100%"></a>
-<h3>💄 Loom &amp; Lustre</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>loomlustreshop.<wbr>com</sub></p>
-<p>Premium fashion, beauty and food store with mega menus, flash sales and an Android app.</p>
+<td width="50%" align="center">
+<a href="https://loomlustreshop.com/"><img src="assets/cards/loom-lustre.jpg?v=1" alt="Loom &amp; Lustre" width="100%"></a>
+<sub><b><a href="https://loomlustreshop.com/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/Loom-Lustre">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
+<td width="50%" align="center">
+<a href="https://lifebdshop.com/"><img src="assets/cards/lifebdshop.jpg?v=1" alt="Life BD Shop" width="100%"></a>
+<sub><b><a href="https://lifebdshop.com/">🌐 Visit</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<p><a href="https://loomlustreshop.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/Loom-Lustre"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/sites/westernbd.jpg?v=1209" alt="WesternBD clothing shop on PC and phone" width="100%"></a>
-<h3>👕 WesternBD Shop</h3>
-<p><img src="assets/ui/s-demo.svg" alt="live demo" height="22"><br><sub>github.<wbr>io/<wbr>WESTERNBD-SHOP</sub></p>
-<p>Modern menswear store with big photo slides, a mega menu and a Bangla admin panel.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://lifebdshop.com/"><img src="assets/sites/lifebdshop.jpg?v=1209" alt="Life BD Shop online shoe shop" width="100%"></a>
-<h3>🧡 Life BD Shop</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>lifebdshop.<wbr>com</sub></p>
-<p>Fast orange sneaker shop with one-tap ordering, cash on delivery and a Bangla admin.</p>
+<td width="50%" align="center">
+<a href="https://boostnixmedia.com/"><img src="assets/cards/boostnix.jpg?v=1" alt="Boostnix Media" width="100%"></a>
+<sub><b><a href="https://boostnixmedia.com/">🌐 Visit</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/BOOSTNIX-MEDIA">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
+<td width="50%" align="center">
+<a href="https://jutarbazarbd.com/"><img src="assets/cards/jutar-bazar.jpg?v=1" alt="Jutar Bazar" width="100%"></a>
+<sub><b><a href="https://jutarbazarbd.com/">🌐 Visit</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/JUTAR-BAZAR">💻 Code</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<p><a href="https://lifebdshop.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://boostnixmedia.com/"><img src="assets/sites/boostnix.jpg" alt="Boostnix Media agency website" width="100%"></a>
-<h3>📈 Boostnix Media</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>boostnixmedia.<wbr>com</sub></p>
-<p>Digital marketing agency site with plans, a products store, videos and online orders.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg?v=1209" alt="Jutar Bazar online shoe shop" width="100%"></a>
-<h3>👟 Jutar Bazar</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>jutarbazarbd.<wbr>com</sub></p>
-<p>Bangla-first shoe shop with cart, order tracking, WhatsApp orders and a sales chart.</p>
+<td width="50%" align="center">
+<a href="https://breezeaftabnagar.com/"><img src="assets/cards/breeze.jpg?v=1" alt="Breeze Restaurant &amp; Cafe" width="100%"></a>
+<sub><b><a href="https://breezeaftabnagar.com/">🌐 Visit</a></b></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<p><a href="https://boostnixmedia.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/BOOSTNIX-MEDIA"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
+<td width="50%" align="center">
+<a href="https://mithuvhai.com/"><img src="assets/cards/mithu-bhai.jpg?v=1" alt="MITHU VHAI" width="100%"></a>
+<sub><b><a href="https://mithuvhai.com/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/Mithu-Bhai">💻 Code</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<p><a href="https://jutarbazarbd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/JUTAR-BAZAR"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://breezeaftabnagar.com/"><img src="assets/sites/breeze.jpg" alt="Breeze Restaurant and Cafe website" width="100%"></a>
-<h3>🍽️ Breeze Restaurant &amp; Cafe</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>breezeaftabnagar.<wbr>com</sub></p>
-<p>Restaurant in Aftabnagar with family feasts, online ordering and a bilingual admin.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg?v=57" alt="MITHU VHAI premium footwear store" width="100%"></a>
-<h3>👞 MITHU VHAI</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>mithuvhai.<wbr>com</sub></p>
-<p>Premium footwear store with coupons, courier booking and an admin Android app.</p>
+<td width="50%" align="center">
+<a href="https://jovialtherapy.com/"><img src="assets/cards/jovial-therapy.jpg?v=1" alt="Jovial Therapy by Essha" width="100%"></a>
+<sub><b><a href="https://jovialtherapy.com/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://abid2929.github.io/JOVIAL-THERAPY/admin/index.html">🔑 Admin</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/JOVIAL-THERAPY">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a></p>
+<td width="50%" align="center">
+<a href="https://petversebd.com/"><img src="assets/cards/petverse.jpg?v=1" alt="PetVerse" width="100%"></a>
+<sub><b><a href="https://petversebd.com/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/petverse">💻 Code</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<p><a href="https://mithuvhai.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/Mithu-Bhai"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://jovialtherapy.com/"><img src="assets/sites/jovial-therapy.jpg" alt="Jovial Therapy herbal hair care website on PC and phone" width="52%" align="left"></a>
-<h3>🌿 Jovial Therapy by Essha</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>jovialtherapy.com</sub></p>
-<p>Herbal hair-care brand site in pink and green: home, a Shop page and a separate landing page for every product (made for Facebook ads), cash on delivery orders and WhatsApp ordering. Bangladesh SEO (Bangla lines, product schema, sitemap), Facebook Pixel + Conversions API, GA4 and Search Console, and an admin panel with orders, sales chart, order source, visitors, products and backup.</p>
-<p><kbd>PHP 7.4+</kbd> <kbd>JSON</kbd> <kbd>JavaScript</kbd> <kbd>FB Pixel + CAPI</kbd> <kbd>GA4</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://jovialtherapy.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/JOVIAL-THERAPY/admin/index.html"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/JOVIAL-THERAPY"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-<br clear="all">
+<td width="50%" align="center">
+<a href="https://bashundharakaziofficebd.com/"><img src="assets/cards/kazi.jpg?v=1" alt="Bashundhara Kazi Office" width="100%"></a>
+<sub><b><a href="https://bashundharakaziofficebd.com/">🌐 Visit</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://petversebd.com/"><img src="assets/sites/petverse.jpg?v=1209" alt="PetVerse pet shop" width="100%"></a>
-<h3>🐾 PetVerse</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>petversebd.<wbr>com</sub></p>
-<p>Pet shop for Bashundhara and Baridhara: food, toys, pharmacy and home service booking.</p>
+<td width="50%" align="center">
+<a href="https://shuvobhai.com/"><img src="assets/cards/christmas-gallery.jpg?v=1" alt="Shuvo Bhai · Christmas Gallery" width="100%"></a>
+<sub><b><a href="https://shuvobhai.com/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://abid2929.github.io/Christmas-Gallery/admin/">🔑 Admin</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/Christmas-Gallery">💻 Code</a></b></sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://bashundharakaziofficebd.com/"><img src="assets/sites/kazi.jpg" alt="Bashundhara Kazi Office website" width="100%"></a>
-<h3>🕌 Bashundhara Kazi Office</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22"><br><sub>bashundharakaziofficebd.<wbr>com</sub></p>
-<p>Bangla + English service site for a Kazi office with gallery, videos and an admin.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p><a href="https://petversebd.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/petverse"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
-</td>
-<td width="50%" valign="top">
-<p><a href="https://bashundharakaziofficebd.com/"><img src="assets/ui/b-visit.svg" alt="Open" height="24"></a> <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-"><img src="assets/ui/b-code.svg" alt="Code" height="24"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://shuvobhai.com/"><img src="assets/sites/christmas-gallery.jpg?v=1209" alt="Christmas Gallery decoration shop" width="52%" align="left"></a>
-<h3>🎄 Shuvo Bhai · Christmas Gallery</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>shuvobhai.com</sub></p>
-<p>Red and gold Christmas decoration shop in Bangla with an English switch: trees, balls, lights, Santa showpieces, wreaths and gifts, with WhatsApp ordering.</p>
-<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
-<p><a href="https://shuvobhai.com/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/Christmas-Gallery/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/Christmas-Gallery"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://social.boostnixmedia.com/"><img src="assets/sites/social.jpg" alt="Boostnix Social publishing platform" width="52%" align="left"></a>
-<h3>📣 Boostnix Social</h3>
-<p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>social.boostnixmedia.com</sub></p>
-<p>Social media publishing platform: write once and post or schedule to Facebook, Instagram, YouTube, TikTok, X, Threads, LinkedIn, Pinterest, Telegram and WhatsApp, with a calendar, bulk scheduler, analytics and an AI assistant.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>Cron</kbd> <kbd>Official APIs</kbd> <kbd>Gemini AI</kbd></p>
-<p><a href="https://social.boostnixmedia.com/"><img src="assets/ui/b-app.svg" alt="Open" height="34"></a></p>
+<td width="50%" align="center">
+<a href="https://social.boostnixmedia.com/"><img src="assets/cards/social.jpg?v=1" alt="Boostnix Social" width="100%"></a>
+<sub><b><a href="https://social.boostnixmedia.com/">🚀 Open app</a></b></sub>
 </td>
 </tr>
 </table>
@@ -215,65 +134,41 @@
 
 <table>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/sites/bus-fare.jpg" alt="Dhaka Bus Fare app on PC and phone" width="52%" align="left"></a>
-<h3>🚌 Dhaka Bus Fare</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/DHAKA-BUS-FARE</sub></p>
-<p>A free, ride-app style tool for Dhaka commuters with 4 pages: Fare finder, All routes, All stops and Bus companies. Type any two stops (Bangla, Banglish or with typos) and get the official BRTA fare, the student fare and the distance, with the route drawn on a map with direction arrows, next stops with minutes, your nearest stop by GPS and saved trips. Installable as a phone app. 113 routes, 300+ stops, dark mode and a Bangla help bot.</p>
-<p><kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>BRTA fare data</kbd> <kbd>Bangla bot</kbd></p>
-<p><a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/ui/b-demo.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/DHAKA-BUS-FARE"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-<br clear="all">
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/cards/westernbd.jpg?v=1" alt="WesternBD Shop" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/WESTERNBD-SHOP/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/WESTERNBD-SHOP">💻 Code</a></b></sub>
+</td>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/cards/bus-fare.jpg?v=1" alt="Dhaka Bus Fare" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/DHAKA-BUS-FARE/">▶️ Demo</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/DHAKA-BUS-FARE">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/sites/elite-smart-hub.jpg?v=1209" alt="Elite Smart Hub premium subscription shop" width="52%" align="left"></a>
-<h3>👑 Elite Smart Hub</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/ELITE-SMART-HUB</sub></p>
-<p>Red and white shop for 100+ digital subscriptions (ChatGPT, Gemini, Claude, Netflix, Spotify, Canva, VPN): instant search, 10 category shortcuts, a page for every product, bKash / Nagad / Rocket and a 5-tab phone bar.</p>
-<p><kbd>HTML</kbd> <kbd>JavaScript</kbd> <kbd>PHP</kbd> <kbd>JSON</kbd></p>
-<p><a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/ELITE-SMART-HUB/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/ELITE-SMART-HUB"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/cards/elite-smart-hub.jpg?v=1" alt="Elite Smart Hub" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/ELITE-SMART-HUB/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://abid2929.github.io/ELITE-SMART-HUB/admin/">🔑 Admin</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/ELITE-SMART-HUB">💻 Code</a></b></sub>
+</td>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/cards/rana-shop.jpg?v=1" alt="Rana Shop" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/RANA-SHOP/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://abid2929.github.io/RANA-SHOP/admin/">🔑 Admin</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/RANA-SHOP">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/sites/rana-shop.jpg?v=81" alt="Rana Shop clothing store on PC and phone" width="52%" align="left"></a>
-<h3>👔 Rana Shop</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/RANA-SHOP</sub></p>
-<p>Full-width menswear store for shirts, pants, t-shirts and shoes: a 4-photo hero with big RANA SHOP type, search, category columns, Sale page, cart and cash on delivery, and an admin panel with orders, courier copy and print.</p>
-<p><kbd>PHP 8</kbd> <kbd>MySQL</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://abid2929.github.io/RANA-SHOP/admin/"><img src="assets/ui/b-admin.svg" alt="Admin demo" height="34"></a> <a href="https://github.com/abid2929/RANA-SHOP"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/cards/daazbd.jpg?v=1" alt="DaazBD" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/DAAZBD/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/DAAZBD">💻 Code</a></b></sub>
+</td>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/cards/obichol.jpg?v=1" alt="Obichol Fashion House" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/">🛍️ Shop</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/OBICHOL-FASHION-HOUSE">💻 Code</a></b></sub>
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg?v=1209" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
-<h3>👞 DaazBD</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/DAAZBD · new</sub></p>
-<p>Premium men's shoe shop for Fortune Shopping Mall, Mouchak: photo hero slider, shop by category, wishlist and cart, order tracking, cash on delivery all over Bangladesh, a phone app-style bottom bar and a Bangla admin panel.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://abid2929.github.io/DAAZBD/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/DAAZBD"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/cards/ai-reply.jpg?v=1" alt="AI Auto-Reply for Messenger &amp; WhatsApp" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/">▶️ Demo</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/BOOSTNIX-AI-REPLY">📄 Showcase</a></b></sub>
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg?v=3" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
-<h3>👕 Obichol Fashion House</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/OBICHOL-FASHION-HOUSE · new</sub></p>
-<p>Wholesale readymade garments site for shop owners all over Bangladesh: opens in full Bangla with an English switch, boys, girls, men's, ladies and baby wear in lots, mix sizes in one lot, a scroll "how it works" with a live phone mockup, delivery charge card, district finder for all 64 districts and a Bangla admin panel with an Android app.</p>
-<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/ui/b-shop.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/OBICHOL-FASHION-HOUSE"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/sites/ai-reply.jpg" alt="AI auto-reply chat for Facebook Messenger and WhatsApp" width="52%" align="left"></a>
-<h3>🤖 AI Auto-Reply for Messenger &amp; WhatsApp</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/BOOSTNIX-AI-REPLY · new</sub></p>
-<p>An AI sales assistant for Facebook pages and WhatsApp that talks like a real person in Bangla or English: it reads product screenshots, sends the photo card and link, offers packages, collects name, phone and address, confirms the order with an order number and drops it into the shop's admin with a Gmail alert. One Bangla panel runs about 20 pages.</p>
-<p><kbd>PHP 8</kbd> <kbd>Gemini AI</kbd> <kbd>Messenger API</kbd> <kbd>WhatsApp Cloud API</kbd></p>
-<p><a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/ui/b-demo.svg" alt="Watch demo" height="34"></a> <a href="https://github.com/abid2929/BOOSTNIX-AI-REPLY"><img src="assets/ui/b-code.svg" alt="Showcase" height="34"></a></p>
-</td>
+<td width="50%"></td>
 </tr>
 </table>
 
