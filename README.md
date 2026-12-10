@@ -35,6 +35,7 @@
 - 👞 **[MITHU VHAI](https://mithuvhai.com/)** v5.7: premium footwear store, now live on its own domain.
 - 🌿 **[Jovial Therapy](https://jovialtherapy.com/)**: herbal hair-care brand, now live on its own domain with 2 combo offers.
 - 🐾 **[PetVerse](https://petversebd.com/)**: Friday offer, Steadfast + Pathao courier booking and phone order alerts for the owner.
+- 🔌 **[E-commerce Integrations](https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/)**: 24 add-ons I set up for online shops (tracking, courier, payment, chat, security), in English and Bangla.
 - 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
 - 👞 **[DaazBD](https://abid2929.github.io/DAAZBD/)**: new premium men's shoe shop with a Bangla admin panel.
 - 👕 **[Obichol Fashion House](https://abid2929.github.io/OBICHOL-FASHION-HOUSE/)**: new wholesale (পাইকারি) garments site that opens in Bangla, for shops in all 64 districts.
@@ -168,7 +169,10 @@
 <a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/cards/ai-reply.jpg?v=1" alt="AI Auto-Reply for Messenger &amp; WhatsApp" width="100%"></a>
 <sub><b><a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/">▶️ Demo</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/BOOSTNIX-AI-REPLY">📄 Showcase</a></b></sub>
 </td>
-<td width="50%"></td>
+<td width="50%" align="center">
+<a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/"><img src="assets/cards/ecommerce-integrations.jpg?v=1" alt="E-commerce Integrations" width="100%"></a>
+<sub><b><a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/">▶️ Demo</a> &nbsp;·&nbsp; <a href="https://github.com/abid2929/ECOMMERCE-INTEGRATIONS">💻 Code</a></b></sub>
+</td>
 </tr>
 </table>
 
