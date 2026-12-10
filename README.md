@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="#live-websites"><img src="assets/banner.jpg?v=1" alt="Hi, I am Abid · Full Stack Web Developer · I build websites &amp; online shops that sell" width="680"></a>
+  <a href="#live-websites"><img src="assets/banner.jpg?v=5" alt="Hi, I am Abid · Full Stack Web Developer · I build websites &amp; online shops that sell" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="assets/ui/typing.svg?v=2" alt="Online shops + Bangla admin · AI chatbots that sell · Fast, phone-first websites" width="480">
+  <img src="assets/ui/typing.svg" alt="Online shops with an easy Bangla admin panel · AI chatbots for Messenger and WhatsApp · Fast, phone-first websites" width="100%">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ui/stats.svg?v=2000" alt="19 projects built · 12 live on real domains · 13 online shops with admin · Bangla + English" width="460">
+  <img src="assets/ui/stats.svg?v=1913" alt="19 projects built · 12 live on real domains · 13 online shops with admin · Bangla + English" width="100%">
 </p>
 
 ---
@@ -35,7 +35,7 @@
 ## 🧰 Tools I work with
 
 <p align="center">
-  <img src="assets/ui/tools.svg?v=2" alt="HTML5, CSS3, JavaScript, TypeScript, PHP 8, SQLite, MySQL, Astro, Three.js, GSAP, Gemini AI, cPanel, GitHub Pages, Facebook Pixel, Google Analytics 4, SEO" width="400">
+  <img src="assets/ui/tools.svg" alt="HTML5, CSS3, JavaScript, TypeScript, PHP 8, SQLite, MySQL, Astro, Three.js, GSAP, Gemini AI, cPanel, GitHub Pages, Facebook Pixel, Google Analytics 4, SEO" width="100%">
 </p>
 
 ---
@@ -51,66 +51,66 @@
 
 <a id="live-websites"></a>
 
-<p align="center"><img src="assets/ui/h-live.svg?v=2" alt="Live websites" width="460"></p>
+<p align="center"><img src="assets/ui/h-live.svg" alt="My websites" width="100%"></p>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://abidora.boostnixmedia.com/"><img src="assets/cards/abidora.jpg?v=4" alt="Abidora" width="380"></a>
+<a href="https://abidora.boostnixmedia.com/"><img src="assets/cards/abidora.jpg?v=5" alt="Abidora" width="100%"></a>
 <p><a href="https://abidora.boostnixmedia.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a> <a href="https://github.com/abid2929/ABID-ORA"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://loomlustreshop.com/"><img src="assets/cards/loom-lustre.jpg?v=4" alt="Loom &amp; Lustre" width="380"></a>
+<a href="https://loomlustreshop.com/"><img src="assets/cards/loom-lustre.jpg?v=5" alt="Loom &amp; Lustre" width="100%"></a>
 <p><a href="https://loomlustreshop.com/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/Loom-Lustre"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://lifebdshop.com/"><img src="assets/cards/lifebdshop.jpg?v=4" alt="Life BD Shop" width="380"></a>
+<a href="https://lifebdshop.com/"><img src="assets/cards/lifebdshop.jpg?v=5" alt="Life BD Shop" width="100%"></a>
 <p><a href="https://lifebdshop.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://boostnixmedia.com/"><img src="assets/cards/boostnix.jpg?v=4" alt="Boostnix Media" width="380"></a>
+<a href="https://boostnixmedia.com/"><img src="assets/cards/boostnix.jpg?v=5" alt="Boostnix Media" width="100%"></a>
 <p><a href="https://boostnixmedia.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a> <a href="https://github.com/abid2929/BOOSTNIX-MEDIA"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://jutarbazarbd.com/"><img src="assets/cards/jutar-bazar.jpg?v=4" alt="Jutar Bazar" width="380"></a>
+<a href="https://jutarbazarbd.com/"><img src="assets/cards/jutar-bazar.jpg?v=5" alt="Jutar Bazar" width="100%"></a>
 <p><a href="https://jutarbazarbd.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a> <a href="https://github.com/abid2929/JUTAR-BAZAR"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://breezeaftabnagar.com/"><img src="assets/cards/breeze.jpg?v=4" alt="Breeze Restaurant &amp; Cafe" width="380"></a>
+<a href="https://breezeaftabnagar.com/"><img src="assets/cards/breeze.jpg?v=5" alt="Breeze Restaurant &amp; Cafe" width="100%"></a>
 <p><a href="https://breezeaftabnagar.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://mithuvhai.com/"><img src="assets/cards/mithu-bhai.jpg?v=4" alt="MITHU VHAI" width="380"></a>
+<a href="https://mithuvhai.com/"><img src="assets/cards/mithu-bhai.jpg?v=5" alt="MITHU VHAI" width="100%"></a>
 <p><a href="https://mithuvhai.com/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/Mithu-Bhai"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://jovialtherapy.com/"><img src="assets/cards/jovial-therapy.jpg?v=4" alt="Jovial Therapy by Essha" width="380"></a>
+<a href="https://jovialtherapy.com/"><img src="assets/cards/jovial-therapy.jpg?v=5" alt="Jovial Therapy by Essha" width="100%"></a>
 <p><a href="https://jovialtherapy.com/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/JOVIAL-THERAPY"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://petversebd.com/"><img src="assets/cards/petverse.jpg?v=4" alt="PetVerse" width="380"></a>
+<a href="https://petversebd.com/"><img src="assets/cards/petverse.jpg?v=5" alt="PetVerse" width="100%"></a>
 <p><a href="https://petversebd.com/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/petverse"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://bashundharakaziofficebd.com/"><img src="assets/cards/kazi.jpg?v=4" alt="Bashundhara Kazi Office" width="380"></a>
+<a href="https://bashundharakaziofficebd.com/"><img src="assets/cards/kazi.jpg?v=5" alt="Bashundhara Kazi Office" width="100%"></a>
 <p><a href="https://bashundharakaziofficebd.com/"><img src="assets/ui/c-visit.svg" alt="Visit" height="22"></a> <a href="https://github.com/abid2929/BASHUNDHARA-KAZI-OFFICE-"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://shuvobhai.com/"><img src="assets/cards/christmas-gallery.jpg?v=4" alt="Shuvo Bhai · Christmas Gallery" width="380"></a>
+<a href="https://shuvobhai.com/"><img src="assets/cards/christmas-gallery.jpg?v=5" alt="Shuvo Bhai · Christmas Gallery" width="100%"></a>
 <p><a href="https://shuvobhai.com/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/Christmas-Gallery"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://social.boostnixmedia.com/"><img src="assets/cards/social.jpg?v=4" alt="Boostnix Social" width="380"></a>
+<a href="https://social.boostnixmedia.com/"><img src="assets/cards/social.jpg?v=5" alt="Boostnix Social" width="100%"></a>
 <p><a href="https://social.boostnixmedia.com/"><img src="assets/ui/c-app.svg" alt="Open app" height="22"></a></p>
 </td>
 </tr>
@@ -118,46 +118,46 @@
 
 <a id="live-demos"></a>
 
-<p align="center"><img src="assets/ui/h-pages.svg?v=2" alt="Live demos" width="460"></p>
+<p align="center"><img src="assets/ui/h-pages.svg" alt="Live demos on GitHub Pages" width="100%"></p>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/cards/westernbd.jpg?v=4" alt="WesternBD Shop" width="380"></a>
+<a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/cards/westernbd.jpg?v=5" alt="WesternBD Shop" width="100%"></a>
 <p><a href="https://abid2929.github.io/WESTERNBD-SHOP/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/WESTERNBD-SHOP"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/cards/bus-fare.jpg?v=4" alt="Dhaka Bus Fare" width="380"></a>
+<a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/cards/bus-fare.jpg?v=5" alt="Dhaka Bus Fare" width="100%"></a>
 <p><a href="https://abid2929.github.io/DHAKA-BUS-FARE/"><img src="assets/ui/c-demo.svg" alt="Demo" height="22"></a> <a href="https://github.com/abid2929/DHAKA-BUS-FARE"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/cards/elite-smart-hub.jpg?v=4" alt="Elite Smart Hub" width="380"></a>
+<a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/cards/elite-smart-hub.jpg?v=5" alt="Elite Smart Hub" width="100%"></a>
 <p><a href="https://abid2929.github.io/ELITE-SMART-HUB/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/ELITE-SMART-HUB"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/cards/rana-shop.jpg?v=4" alt="Rana Shop" width="380"></a>
+<a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/cards/rana-shop.jpg?v=5" alt="Rana Shop" width="100%"></a>
 <p><a href="https://abid2929.github.io/RANA-SHOP/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/RANA-SHOP"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/cards/daazbd.jpg?v=4" alt="DaazBD" width="380"></a>
+<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/cards/daazbd.jpg?v=5" alt="DaazBD" width="100%"></a>
 <p><a href="https://abid2929.github.io/DAAZBD/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/DAAZBD"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/cards/obichol.jpg?v=4" alt="Obichol Fashion House" width="380"></a>
+<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/cards/obichol.jpg?v=5" alt="Obichol Fashion House" width="100%"></a>
 <p><a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/ui/c-shop.svg" alt="Shop" height="22"></a> <a href="https://github.com/abid2929/OBICHOL-FASHION-HOUSE"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/cards/ai-reply.jpg?v=4" alt="AI Auto-Reply for Messenger &amp; WhatsApp" width="380"></a>
+<a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/cards/ai-reply.jpg?v=5" alt="AI Auto-Reply for Messenger &amp; WhatsApp" width="100%"></a>
 <p><a href="https://abid2929.github.io/BOOSTNIX-AI-REPLY/"><img src="assets/ui/c-demo.svg" alt="Demo" height="22"></a> <a href="https://github.com/abid2929/BOOSTNIX-AI-REPLY"><img src="assets/ui/c-code.svg" alt="Showcase" height="22"></a></p>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/"><img src="assets/cards/ecommerce-integrations.jpg?v=4" alt="E-commerce Integrations" width="380"></a>
+<a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/"><img src="assets/cards/ecommerce-integrations.jpg?v=5" alt="E-commerce Integrations" width="100%"></a>
 <p><a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/"><img src="assets/ui/c-demo.svg" alt="Demo" height="22"></a> <a href="https://github.com/abid2929/ECOMMERCE-INTEGRATIONS"><img src="assets/ui/c-code.svg" alt="Code" height="22"></a></p>
 </td>
 </tr>
@@ -166,7 +166,7 @@
 <sub>Every shop comes with an easy admin panel I designed, in Bangla and English: products, orders, banners, reviews, delivery charges, staff roles and backups, all from a phone.</sub>
 
 <p align="center">
-  <a href="https://wa.me/8801775776473"><img src="assets/ui/cta.svg?v=2" alt="Need a website or online shop? Message me on WhatsApp" width="460"></a>
+  <a href="https://wa.me/8801775776473"><img src="assets/ui/cta.svg" alt="Need a website or online shop? Message me on WhatsApp" width="100%"></a>
 </p>
 
 ---
