@@ -31,17 +31,10 @@
 
 ## 🆕 Latest work · December 2026
 
-- 🎄 **[Shuvo Bhai · Christmas Gallery](https://shuvobhai.com/)**: now live on its own domain, with an admin Android app.
-- 👞 **[MITHU VHAI](https://mithuvhai.com/)** v5.7: premium footwear store, now live on its own domain.
-- 🌿 **[Jovial Therapy](https://jovialtherapy.com/)**: herbal hair-care brand, now live on its own domain with 2 combo offers.
-- 🐾 **[PetVerse](https://petversebd.com/)**: Friday offer, Steadfast + Pathao courier booking and phone order alerts for the owner.
-- 🔌 **[E-commerce Integrations](https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/)**: 24 add-ons I set up for online shops (tracking, courier, payment, chat, security), in English and Bangla.
-- 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
-- 👞 **[DaazBD](https://abid2929.github.io/DAAZBD/)**: new premium men's shoe shop with a Bangla admin panel.
-- 👕 **[Obichol Fashion House](https://abid2929.github.io/OBICHOL-FASHION-HOUSE/)**: new wholesale (পাইকারি) garments site that opens in Bangla, for shops in all 64 districts.
-- 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.14: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
-- 👕 **[WesternBD Shop](https://abid2929.github.io/WESTERNBD-SHOP/)**: brand-new editorial clothing store with a hover mega menu.
-- 🍽️ **[Breeze Restaurant](https://breezeaftabnagar.com/)**: new premium restaurant site with online ordering, now live.
+- 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)**: fashion, beauty and food store, live with its own Android app.
+- 👞 **[MITHU VHAI](https://mithuvhai.com/)**: premium footwear store, now live on its own domain.
+- 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales bot that chats in Bangla on Messenger and WhatsApp and takes orders.
+- 🔌 **[E-commerce Integrations](https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/)**: 24 add-ons I set up for online shops.
 
 ---
 
