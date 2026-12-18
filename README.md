@@ -108,7 +108,7 @@
 <p>Digital marketing agency site with plans, a digital products store and its own admin.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg?v=1210" alt="Jutar Bazar online shoe shop" width="100%"></a>
+<a href="https://jutarbazarbd.com/"><img src="assets/sites/jutar-bazar.jpg?v=1218" alt="Jutar Bazar online shoe shop" width="100%"></a>
 <h3>👟 Jutar Bazar</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>jutarbazarbd.com</sub></p>
 <p>Bangla-first shoe shop with cart, order tracking and an admin with AI captions.</p>
@@ -132,7 +132,7 @@
 <p>Restaurant site for Aftabnagar with online orders, area delivery and a Bangla admin.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg?v=1210" alt="MITHU VHAI premium footwear store" width="100%"></a>
+<a href="https://mithuvhai.com/"><img src="assets/sites/mithu-bhai.jpg?v=1218" alt="MITHU VHAI premium footwear store" width="100%"></a>
 <h3>👞 MITHU VHAI</h3>
 <p><img src="assets/ui/s-live.svg" alt="live" height="22">&nbsp; <sub>mithuvhai.com</sub></p>
 <p>Premium footwear store with coupons, courier booking and an admin Android app.</p>
@@ -243,7 +243,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg?v=1210" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/DAAZBD/"><img src="assets/sites/daazbd.jpg?v=1218" alt="DaazBD premium men's shoe shop on PC and phone" width="52%" align="left"></a>
 <h3>👞 DaazBD</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/DAAZBD · new</sub></p>
 <p>Men's shoe shop with photo slider, wishlist, order tracking and a Bangla admin.</p>
@@ -253,7 +253,7 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg?v=1210" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/OBICHOL-FASHION-HOUSE/"><img src="assets/sites/obichol.jpg?v=1218" alt="Obichol Fashion House wholesale garments site on PC and phone" width="52%" align="left"></a>
 <h3>👕 Obichol Fashion House</h3>
 <p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/OBICHOL-FASHION-HOUSE · new</sub></p>
 <p>Wholesale garments site in Bangla for shops in all 64 districts, with an admin app.</p>
