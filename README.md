@@ -23,7 +23,7 @@
 
 ## 🆕 Latest work · December 2026
 
-- 🍽️ **[QR Dine](https://abid2929.github.io/qr-dine/)**: QR/NFC table-order system for restaurants: photo menu, pay first with bKash or Nagad, kitchen screen and loyalty rewards.
+- 🍽️ **[QR Dine](https://abid2929.github.io/QR-DINE/)**: QR/NFC table-order system for restaurants: photo menu, pay first with bKash or Nagad, kitchen screen and loyalty rewards.
 - 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.14: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
 - 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
 - 🔌 **[E-commerce Integrations](https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/)**: 24 add-ons I set up for online shops (tracking, courier, payment, chat, security), in English and Bangla.
@@ -283,12 +283,12 @@
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://abid2929.github.io/qr-dine/"><img src="assets/sites/qr-dine.jpg?v=1218" alt="QR Dine table-order system for restaurants on PC and phone" width="52%" align="left"></a>
+<a href="https://abid2929.github.io/QR-DINE/"><img src="assets/sites/qr-dine.jpg?v=1218" alt="QR Dine table-order system for restaurants on PC and phone" width="52%" align="left"></a>
 <h3>🍽️ QR Dine · Table Order System</h3>
-<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/qr-dine · new</sub></p>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/QR-DINE · new</sub></p>
 <p>QR / NFC table ordering: photo menu, pay first with bKash or Nagad, kitchen screen, loyalty rewards.</p>
 <p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
-<p><a href="https://abid2929.github.io/qr-dine/"><img src="assets/ui/b-demo.svg" alt="Open demo" height="34"></a> <a href="https://github.com/abid2929/qr-dine"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+<p><a href="https://abid2929.github.io/QR-DINE/"><img src="assets/ui/b-demo.svg" alt="Open demo" height="34"></a> <a href="https://github.com/abid2929/QR-DINE"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
 </table>
