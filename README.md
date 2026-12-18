@@ -23,8 +23,8 @@
 
 ## 🆕 Latest work · December 2026
 
+- 🍽️ **[QR Dine](https://abid2929.github.io/qr-dine/)**: QR/NFC table-order system for restaurants: photo menu, pay first with bKash or Nagad, kitchen screen and loyalty rewards.
 - 💄 **[Loom &amp; Lustre](https://loomlustreshop.com/)** v2.0.14: new Food department (42 products), country filter, sliding product photos, admin photo cropper and a Play Store Android app build.
-- 👞 **[MITHU VHAI](https://mithuvhai.com/)** v5.7: premium footwear store, now live on its own domain.
 - 🤖 **[AI Auto-Reply](https://abid2929.github.io/BOOSTNIX-AI-REPLY/)**: AI sales assistant for Facebook Messenger and WhatsApp that chats in Bangla, reads screenshots and takes orders by itself.
 - 🔌 **[E-commerce Integrations](https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/)**: 24 add-ons I set up for online shops (tracking, courier, payment, chat, security), in English and Bangla.
 
@@ -279,6 +279,16 @@
 <p>24 add-ons I set up for online shops in Bangladesh: tracking, courier, payment, chat and security, explained in English and Bangla.</p>
 <p><kbd>Tracking</kbd> <kbd>Courier</kbd> <kbd>Payment</kbd> <kbd>Security</kbd></p>
 <p><a href="https://abid2929.github.io/ECOMMERCE-INTEGRATIONS/"><img src="assets/ui/b-demo.svg" alt="Open" height="34"></a> <a href="https://github.com/abid2929/ECOMMERCE-INTEGRATIONS"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://abid2929.github.io/qr-dine/"><img src="assets/sites/qr-dine.jpg?v=1218" alt="QR Dine table-order system for restaurants on PC and phone" width="52%" align="left"></a>
+<h3>🍽️ QR Dine · Table Order System</h3>
+<p><img src="assets/ui/s-pages.svg" alt="pages" height="22">&nbsp; <sub>abid2929.github.io/qr-dine · new</sub></p>
+<p>QR and NFC table ordering for restaurants: guests scan the table, browse a photo menu in Bangla and pay first with bKash, Nagad, bank or cash. Paid orders go straight to a kitchen screen, with a 7-day loyalty reward, an AI menu helper, waiter call and games at the table. The owner runs it all from a Bangla admin panel.</p>
+<p><kbd>PHP 8</kbd> <kbd>SQLite</kbd> <kbd>JavaScript</kbd> <kbd>Admin panel</kbd></p>
+<p><a href="https://abid2929.github.io/qr-dine/"><img src="assets/ui/b-demo.svg" alt="Open demo" height="34"></a> <a href="https://github.com/abid2929/qr-dine"><img src="assets/ui/b-code.svg" alt="Code" height="34"></a></p>
 </td>
 </tr>
 </table>
